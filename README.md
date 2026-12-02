@@ -15,7 +15,7 @@
   - **Internet Archive (Wayback Machine):** [2026-11-22 確定公知タイムスタンプ](https://web.archive.org/web/20261122004517/https://github.com/masanotakashi0308-star/JIN-OS_GLOBAL_STRATEGY)
   - **Archive.today:** [2026-11-22 独立魚拓確定版 (ID:Cf0Eb)](https://archive.li/Cf0Eb)
   - **Software Heritage (UNESCO):** [Universal Code Commons Archive](https://www.softwareheritage.org/)
-  - **Zenodo DOI:** [10.5281/zenodo.24423495](https://doi.org/10.5281/zenodo.24423495) (Concept DOI: [10.5281/zenodo.22958158](https://doi.org/10.5281/zenodo.22958158))
+  - **Zenodo DOI:** [10.5281/zenodo.24758934](https://doi.org/10.5281/zenodo.24758934) (Concept DOI: [10.5281/zenodo.22958158](https://doi.org/10.5281/zenodo.22958158))
 
 ---
 
